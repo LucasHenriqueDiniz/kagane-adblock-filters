@@ -1,0 +1,60 @@
+[Adblock Plus 2.0]
+! Title: Kagane Filters
+! Description: Bloqueio de anuncios, pop-unders e overlays em kagane.to
+! Homepage: https://kagane.to
+! Expires: 1 day
+! Version: 1
+
+! ============================================================
+! 1. POPUPS E POP-UNDERS
+! ============================================================
+*$popup,domain=kagane.to
+||acscdn.com^$important,domain=kagane.to
+||adexchangerapid.com^$important,domain=kagane.to
+
+! ============================================================
+! 2. SCRIPTS DE TERCEIROS
+! ============================================================
+*$script,third-party,domain=kagane.to
+
+! Bloqueios especificos com prioridade
+||ng.trizonegauzy.com^$script,domain=kagane.to,important
+||trizonegauzy.com^$script,domain=kagane.to,important
+||platform.pubadx.one^$script,domain=kagane.to,important
+||aqle3.com^$script,domain=kagane.to,important
+||484r.com^$script,domain=kagane.to,important
+||chagnougroalry.net^$script,domain=kagane.to,important
+
+! ============================================================
+! 3. IFRAMES E IMAGENS (o filtro $script nao alcanca)
+! ============================================================
+||bid.onclckbn.net^$domain=kagane.to
+||js.onclckbnr.com^$domain=kagane.to
+||onclckbnr.com^$domain=kagane.to
+||onclckmn.com^$domain=kagane.to
+||imp9.pubadx.one^$domain=kagane.to
+||pubadx.one^$domain=kagane.to
+||ad.a-ads.com^$domain=kagane.to
+
+! ============================================================
+! 4. COSMETICOS - overlays criados por script inline
+! ============================================================
+! Div fixo 1500x925 com z-index 2147483647 que rouba todos os cliques
+kagane.to##div#dontfoid
+kagane.to##a[href*="adexchangerapid.com"]
+kagane.to##.gfpl-overlay
+kagane.to##.gfpl-bright
+kagane.to##.__bai-container
+kagane.to##.__inst-container
+
+! ============================================================
+! 5. COSMETICOS - espacos de anuncio do leitor
+! ============================================================
+kagane.to##.reader-ad-stack
+kagane.to##ins.pubadx-slot
+kagane.to###frame
+kagane.to##iframe[data-aa]
+kagane.to##a#dl-banner-300x250
+kagane.to##[data-ad-type]
+kagane.to##[data-ad-provider]
+kagane.to##[data-ad-network]
