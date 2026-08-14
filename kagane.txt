@@ -3,7 +3,7 @@
 ! Description: Bloqueio de anuncios, pop-unders e overlays em kagane.to
 ! Homepage: https://kagane.to
 ! Expires: 1 day
-! Version: 1
+! Version: 2
 
 ! ============================================================
 ! 1. POPUPS E POP-UNDERS
@@ -11,6 +11,8 @@
 *$popup,domain=kagane.to
 ||acscdn.com^$important,domain=kagane.to
 ||adexchangerapid.com^$important,domain=kagane.to
+||llvpn.com^$important,domain=kagane.to
+||ay267.com^$important,domain=kagane.to
 
 ! ============================================================
 ! 2. SCRIPTS DE TERCEIROS
@@ -35,6 +37,8 @@
 ||imp9.pubadx.one^$domain=kagane.to
 ||pubadx.one^$domain=kagane.to
 ||ad.a-ads.com^$domain=kagane.to
+||llvpn.com^$domain=kagane.to
+||ay267.com^$domain=kagane.to
 
 ! ============================================================
 ! 4. COSMETICOS - overlays criados por script inline
