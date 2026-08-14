@@ -3,7 +3,7 @@
 ! Description: Bloqueio de anuncios, pop-unders e overlays em kagane.to
 ! Homepage: https://kagane.to
 ! Expires: 1 day
-! Version: 2
+! Version: 3
 
 ! ============================================================
 ! 1. POPUPS E POP-UNDERS
@@ -45,6 +45,12 @@
 ! ============================================================
 ! Div fixo 1500x925 com z-index 2147483647 que rouba todos os cliques
 kagane.to##div#dontfoid
+
+! Iframe invisivel injetado FORA do body (filho direto de <html>).
+! opacity:0 + z-index 2147483647 + 100% da tela = captura todos os cliques.
+kagane.to##html > iframe
+kagane.to##iframe[style*="2147483647"]
+kagane.to##iframe[style*="opacity: 0"]
 kagane.to##a[href*="adexchangerapid.com"]
 kagane.to##.gfpl-overlay
 kagane.to##.gfpl-bright
